@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(./public/fondoDraSantana.png);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+main div {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.boton_mapa {
+  background-color: rgb(78, 172, 217);
+  color: white;
+}
+
+.boton_mapa:hover {
+  background-color: rgb(53, 139, 179);
+  color: white;
+}
+
+.boton_llamada {
+  background-color: rgb(33, 82, 115);
+  color: white;
+}
+
+.boton_llamada:hover {
+  background-color: rgb(24, 72, 101);
+  color: white;
+}
